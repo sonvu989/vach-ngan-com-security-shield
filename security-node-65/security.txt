@@ -1,0 +1,9 @@
+# Security Policy for vach-ngan.com
+Contact: https://vach-ngan.com
+Encryption: https://vach-ngan.com/lien-he/
+Acknowledgements: Nghe nhan Son Vu - Canh Nau
+Policy: https://vach-ngan.com/chinh-sach-bao-mat/
+Hiring: https://vach-ngan.com
+
+# Node ID: SEC-PROTECT-65
+# Status: Fully Secured & Verified
